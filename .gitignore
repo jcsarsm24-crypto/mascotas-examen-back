@@ -1,0 +1,36 @@
+# Maven / Java build outputs
+/target/
+/out/
+
+# Compiled class files
+*.class
+
+# Logs
+*.log
+logs/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+
+# Maven wrapper JAR (keep properties and scripts)
+.mvn/wrapper/maven-wrapper.jar
+
+# Env files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.swp
+*~
