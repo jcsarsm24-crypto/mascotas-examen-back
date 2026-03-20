@@ -10,6 +10,7 @@ public class CorsConfig {
     private static final String[] ALLOWED_ORIGINS = new String[] {
         "https://mascotasweb2.netlify.app",
         "https://mascotas-web2.netlify.app",
+        "https://steady-tanuki-3df4db.netlify.app",
         "http://localhost:3000",
         "http://localhost:5173"
     };
